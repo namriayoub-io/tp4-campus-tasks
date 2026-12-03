@@ -41,10 +41,6 @@ npm install
 npx expo start
 ```
 
-## Screenshots
-
-Les captures d'écran de l'application sont disponibles dans le dossier `screenshots`.
-
 ## Auteur
 
 Ayoub Namri
